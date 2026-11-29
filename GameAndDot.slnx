@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="GameAndDot.Client/GameAndDot.Client.csproj" />
+  <Project Path="GameAndDot.Client/GameAndDot.Client.Console.csproj" />
   <Project Path="GameAndDot.Server/GameAndDot.Server.csproj" />
   <Project Path="GameAndDot/GameAndDot.csproj">
     <Deploy Solution="Debug|*" />
