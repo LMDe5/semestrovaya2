@@ -1,56 +1,59 @@
-﻿using System.Net.Sockets;
+﻿using DotAndGame.Shared;
+using System.Net.Sockets;
 
 namespace GameAndDot.Server
 {
     public class ClientObject
     {
         protected internal string Id { get; } = Guid.NewGuid().ToString();
-        protected internal StreamWriter Writer { get; }
-        protected internal StreamReader Reader { get; }
 
-        TcpClient client;
-        ServerObject server; // объект сервера
+        private readonly TcpClient client;
+        private readonly ServerObject server;
+        private readonly NetworkStream stream;
+        private readonly SemaphoreSlim send = new(1, 1);
 
         public ClientObject(TcpClient tcpClient, ServerObject serverObject)
         {
             client = tcpClient;
             server = serverObject;
-            // получаем NetworkStream для взаимодействия с сервером
-            var stream = client.GetStream();
-            // создаем StreamReader для чтения данных
-            Reader = new StreamReader(stream);
-            // создаем StreamWriter для отправки данных
-            Writer = new StreamWriter(stream);
+            stream = tcpClient.GetStream();
+        }
+
+        protected internal async Task SendAsync(GameMessage msg)
+        {
+            await send.WaitAsync();
+            try
+            {
+                await GraalProtocol.WriteAsync(stream, msg);
+                await stream.FlushAsync();
+            }
+            finally { send.Release(); }
         }
 
         public async Task ProcessAsync()
         {
+            Player? player = null;
             try
             {
-                // получаем имя пользователя
-                string? userName = await Reader.ReadLineAsync();
-                string? message = $"{userName} вошел в чат";
-                // посылаем сообщение о входе в чат всем подключенным пользователям
-                await server.BroadcastMessageAsync(message, Id);
-                Console.WriteLine(message);
-                // в бесконечном цикле получаем сообщения от клиента
+                var join = await GraalProtocol.ReadAsync(stream);
+                if (join == null || string.IsNullOrWhiteSpace(join.Name)) return;
+
+                player = new Player { Id = Id, Name = join.Name.Trim() };
+
+                var error = await server.AddPlayerAsync(player, this);
+                if (error != null)
+                {
+                    await Task.Delay(300);
+                    return;
+                }
+
                 while (true)
                 {
-                    try
-                    {
-                        message = await Reader.ReadLineAsync();
-                        if (message == null) continue;
-                        message = $"{userName}: {message}";
-                        Console.WriteLine(message);
-                        await server.BroadcastMessageAsync(message, Id);
-                    }
-                    catch
-                    {
-                        message = $"{userName} покинул чат";
-                        Console.WriteLine(message);
-                        await server.BroadcastMessageAsync(message, Id);
-                        break;
-                    }
+                    var incoming = await GraalProtocol.ReadAsync(stream);
+                    if (incoming == null) break;
+
+                    // передача пришедшей инфы
+                    await server.HandleGameMessageAsync(player, incoming);
                 }
             }
             catch (Exception e)
@@ -59,16 +62,14 @@ namespace GameAndDot.Server
             }
             finally
             {
-                // в случае выхода из цикла закрываем ресурсы
-                server.RemoveConnection(Id);
+                await server.RemoveConnectionAsync(Id);
             }
         }
-        // закрытие подключения
+
         protected internal void Close()
         {
-            Writer.Close();
-            Reader.Close();
-            client.Close();
+            try { stream.Close(); client.Close(); }
+            catch { }
         }
     }
 }

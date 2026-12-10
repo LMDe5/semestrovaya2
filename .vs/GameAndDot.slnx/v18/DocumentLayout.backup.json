@@ -3,16 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot.server\\game\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|solutionrelative:gameanddot.server\\game\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|c:\\users\\user\\documents\\github\\gameanddot\\dotandgame.shared\\game\\gamerules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|solutionrelative:dotandgame.shared\\game\\gamerules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|solutionrelative:gameanddot\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot\\services\\tcpchatclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|solutionrelative:gameanddot\\services\\tcpchatclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|solutionrelative:gameanddot\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|c:\\users\\user\\documents\\github\\gameanddot\\dotandgame.shared\\graalprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|solutionrelative:dotandgame.shared\\graalprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|c:\\users\\user\\documents\\github\\gameanddot\\dotandgame.shared\\gamemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|solutionrelative:dotandgame.shared\\gamemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|c:\\users\\user\\documents\\github\\gameanddot\\dotandgame.shared\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|solutionrelative:dotandgame.shared\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot\\converters\\flagsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|solutionrelative:gameanddot\\converters\\flagsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot.server\\serverobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|solutionrelative:gameanddot.server\\serverobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot\\services\\graalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|solutionrelative:gameanddot\\services\\graalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot.server\\clientobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|solutionrelative:gameanddot.server\\clientobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|c:\\users\\user\\documents\\github\\gameanddot\\dotandgame.shared\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEB4340-9938-4DD1-B39E-A4C880086CB3}|DotAndGame.Shared\\DotAndGame.Shared.csproj|solutionrelative:dotandgame.shared\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|solutionrelative:gameanddot.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062CB09-352E-65A1-49F5-2423B263EA00}|GameAndDot.Client\\GameAndDot.Client.Console.csproj|c:\\users\\user\\documents\\github\\gameanddot\\gameanddot.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3062CB09-352E-65A1-49F5-2423B263EA00}|GameAndDot.Client\\GameAndDot.Client.Console.csproj|solutionrelative:gameanddot.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,42 +70,175 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TcpChatClient.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\Services\\TcpChatClient.cs",
-              "RelativeDocumentMoniker": "GameAndDot\\Services\\TcpChatClient.cs",
-              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\Services\\TcpChatClient.cs",
-              "RelativeToolTip": "GameAndDot\\Services\\TcpChatClient.cs",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGgAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T14:44:53.715Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\MainPage.xaml",
               "RelativeDocumentMoniker": "GameAndDot\\MainPage.xaml",
               "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\MainPage.xaml",
               "RelativeToolTip": "GameAndDot\\MainPage.xaml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAEgAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowHsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-29T13:23:25.564Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "GameAndDot\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\MainPage.xaml.cs",
               "RelativeToolTip": "GameAndDot\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAAAJUBAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T13:18:48.592Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameRoom.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\Game\\GameRoom.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server\\Game\\GameRoom.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\Game\\GameRoom.cs",
+              "RelativeToolTip": "GameAndDot.Server\\Game\\GameRoom.cs",
+              "ViewState": "AgIAAPUBAAAAAAAAAAAowBMCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:09:22.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameRules.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\Game\\GameRules.cs",
+              "RelativeDocumentMoniker": "DotAndGame.Shared\\Game\\GameRules.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\Game\\GameRules.cs",
+              "RelativeToolTip": "DotAndGame.Shared\\Game\\GameRules.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAA6wEgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:13:19.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameMessage.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\GameMessage.cs",
+              "RelativeDocumentMoniker": "DotAndGame.Shared\\GameMessage.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\GameMessage.cs",
+              "RelativeToolTip": "DotAndGame.Shared\\GameMessage.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:47:28.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GraalProtocol.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\GraalProtocol.cs",
+              "RelativeDocumentMoniker": "DotAndGame.Shared\\GraalProtocol.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\GraalProtocol.cs",
+              "RelativeToolTip": "DotAndGame.Shared\\GraalProtocol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:16:33.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\Player.cs",
+              "RelativeDocumentMoniker": "DotAndGame.Shared\\Player.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\Player.cs",
+              "RelativeToolTip": "DotAndGame.Shared\\Player.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:48:22.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FlagsConverter.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\Converters\\FlagsConverter.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Converters\\FlagsConverter.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\Converters\\FlagsConverter.cs",
+              "RelativeToolTip": "GameAndDot\\Converters\\FlagsConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:27:41.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServerObject.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\ServerObject.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server\\ServerObject.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\ServerObject.cs",
+              "RelativeToolTip": "GameAndDot.Server\\ServerObject.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T15:04:22.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GraalClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\Services\\GraalClient.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Services\\GraalClient.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot\\Services\\GraalClient.cs",
+              "RelativeToolTip": "GameAndDot\\Services\\GraalClient.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:54:41.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClientObject.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\ClientObject.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server\\ClientObject.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\ClientObject.cs",
+              "RelativeToolTip": "GameAndDot.Server\\ClientObject.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAtwC4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:50:13.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CryptoHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\CryptoHelper.cs",
+              "RelativeDocumentMoniker": "DotAndGame.Shared\\CryptoHelper.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\CryptoHelper.cs",
+              "RelativeToolTip": "DotAndGame.Shared\\CryptoHelper.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:20:56.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\Program.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Server\\Program.cs",
+              "RelativeToolTip": "GameAndDot.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T15:04:29.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Client\\Program.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\GameAndDot.Client\\Program.cs",
+              "RelativeToolTip": "GameAndDot.Client\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAWwCcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:40:39.495Z"
             }
           ]
         }

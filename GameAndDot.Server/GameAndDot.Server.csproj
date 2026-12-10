@@ -8,6 +8,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\DotAndGame.Shared\DotAndGame.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Compile Update="Settings.cs">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Compile>

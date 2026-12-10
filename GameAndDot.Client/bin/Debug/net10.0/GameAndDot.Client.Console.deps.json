@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "GameAndDot.Client.Console/1.0.0": {
+        "dependencies": {
+          "DotAndGame.Shared": "1.0.0"
+        },
         "runtime": {
           "GameAndDot.Client.Console.dll": {}
+        }
+      },
+      "DotAndGame.Shared/1.0.0": {
+        "runtime": {
+          "DotAndGame.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "GameAndDot.Client.Console/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DotAndGame.Shared/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

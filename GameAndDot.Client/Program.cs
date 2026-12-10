@@ -1,6 +1,7 @@
 ﻿using GameAndDot.Client;
 using System.Net.Sockets;
 using System.Text.Json;
+using DotAndGame.Shared;
 
 Settings setting = ReadJson();
 
@@ -34,8 +35,14 @@ Reader?.Close();
 // отправка сообщений
 async Task SendMessageAsync(StreamWriter writer)
 {
+    var joinMessage = new GameMessage
+    {
+        Type = "Join",
+        Name = userName
+    };
+    string json = JsonSerializer.Serialize(joinMessage);
     // сначала отправляем имя
-    await writer.WriteLineAsync(userName);
+    await writer.WriteLineAsync(json);
     await writer.FlushAsync();
     Console.WriteLine("Для отправки сообщений введите сообщение и нажмите Enter");
 

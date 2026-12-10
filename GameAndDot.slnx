@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="DotAndGame.Shared/DotAndGame.Shared.csproj" Id="cfeb4340-9938-4dd1-b39e-a4c880086cb3" />
   <Project Path="GameAndDot.Client/GameAndDot.Client.Console.csproj" />
   <Project Path="GameAndDot.Server/GameAndDot.Server.csproj" />
   <Project Path="GameAndDot/GameAndDot.csproj">

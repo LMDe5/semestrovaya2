@@ -16,3 +16,6 @@ C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\obj\Debug\net10.0\Ga
 C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\obj\Debug\net10.0\GameAndDot.Client.Console.genruntimeconfig.cache
 C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\obj\Debug\net10.0\ref\GameAndDot.Client.Console.dll
 C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\obj\Debug\net10.0\GameAndD.81C52322.Up2Date
+C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\bin\Debug\net10.0\DotAndGame.Shared.dll
+C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\bin\Debug\net10.0\DotAndGame.Shared.pdb
+C:\Users\user\Documents\GitHub\GameAndDot\GameAndDot.Client\obj\Debug\net10.0\GameAndDot.Client.Console.csproj.AssemblyReference.cache
