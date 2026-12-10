@@ -1,14 +1,14 @@
 ﻿using GameAndDot.Server;
 using System.Text.Json;
+using DotAndGame.Shared;
 
-Settings settings;
-ReadJson();
+Settings settings = ReadJson();
 
 ServerObject server = new ServerObject();// создаем сервер
 await server.ListenAsync(); // запускаем сервер
 
-void ReadJson()
+Settings ReadJson()
 {
     string jsonString = File.ReadAllText("Settings.Json");
-    settings = JsonSerializer.Deserialize<Settings>(jsonString);
+    return JsonSerializer.Deserialize<Settings>(jsonString);
 }

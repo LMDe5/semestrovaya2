@@ -15,7 +15,6 @@
 
         // старт / роли
         public int Role { get; set; }
-        public List<string>? Known { get; set; }
 
         // состояние
         public int Phase { get; set; }

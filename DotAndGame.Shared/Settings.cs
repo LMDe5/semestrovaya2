@@ -1,4 +1,4 @@
-﻿namespace GameAndDot.Client
+﻿namespace DotAndGame.Shared
 {
     public class Settings
     {

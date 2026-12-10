@@ -17,10 +17,4 @@
     </Compile>
   </ItemGroup>
 
-  <ItemGroup>
-    <None Update="Settings.Json">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
-
 </Project>

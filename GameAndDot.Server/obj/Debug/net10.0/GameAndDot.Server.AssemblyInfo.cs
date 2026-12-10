@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GameAndDot.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ce36c445c6e18dd5602a230853f52fc50b50b90")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66f0b05b6ff9a45cc4995f87be1e0ba75744106b")]
 [assembly: System.Reflection.AssemblyProductAttribute("GameAndDot.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GameAndDot.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
