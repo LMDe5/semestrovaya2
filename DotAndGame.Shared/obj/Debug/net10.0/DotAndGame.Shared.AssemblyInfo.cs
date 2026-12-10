@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DotAndGame.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdb15e9a951e95dccad1af93a39f30f6a46e54cd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ce36c445c6e18dd5602a230853f52fc50b50b90")]
 [assembly: System.Reflection.AssemblyProductAttribute("DotAndGame.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DotAndGame.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

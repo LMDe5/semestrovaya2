@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\DotAndGame.Shared.csproj": {}
+    "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\DotAndGame.Shared\\DotAndGame.Shared.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\DotAndGame.Shared.csproj": {
+    "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\DotAndGame.Shared\\DotAndGame.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\DotAndGame.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\DotAndGame.Shared\\DotAndGame.Shared.csproj",
         "projectName": "DotAndGame.Shared",
-        "projectPath": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\DotAndGame.Shared.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\DotAndGame.Shared\\DotAndGame.Shared.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\GitHub\\GameAndDot\\DotAndGame.Shared\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\DotAndGame.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
