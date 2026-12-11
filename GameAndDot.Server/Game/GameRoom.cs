@@ -140,7 +140,7 @@ namespace GameAndDot.Server.Game
             for (var i = 0; i < players.Count && i < roles.Count; i++)
                 players[i].Role = roles[i];
 
-            // лидер выбирается один раз на всю игру
+            // лидер выбирается один раз на весь раунд
             var first = players[Random.Shared.Next(players.Count)];
             leaderId = first.Id;
             first.Flags |= PlayerFlags.IsLeader;
