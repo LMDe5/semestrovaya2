@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GameAndDot.MainPage"
+             Title="Тайный Грааль"
+             BackgroundColor="#12141A"
+             Shell.BackgroundColor="#12141A"
+             Shell.TitleColor="#EDE6D6"
+             Shell.ForegroundColor="#EDE6D6">
+
+    <!--
+      Палитра «Тёмный Грааль» (цвета — литералами, чтобы не зависеть от StaticResource):
+        фон страницы   #12141A
+        панель         #1E2128
+        поле ввода     #171A20
+        текст          #EDE6D6
+        вторичный      #9A917E
+        акцент/золото  #C9A227
+        кнопки         #2A2E37
+    -->
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <!-- Все кнопки сразу: тёмные с золотой рамкой -->
+            <Style TargetType="Button">
+                <Setter Property="BackgroundColor" Value="#2A2E37"/>
+                <Setter Property="TextColor" Value="#EDE6D6"/>
+                <Setter Property="BorderColor" Value="#C9A227"/>
+                <Setter Property="BorderWidth" Value="1"/>
+                <Setter Property="CornerRadius" Value="8"/>
+                <Setter Property="Padding" Value="14,8"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <Grid Padding="14" RowDefinitions="Auto,*" RowSpacing="14">
+
+        <!-- Вход -->
+        <VerticalStackLayout x:Name="LoginLayout" Grid.Row="0" Spacing="10"
+                             VerticalOptions="Center">
+            <Label Text="Тайный Грааль" FontSize="28" FontAttributes="Bold"
+                   TextColor="#C9A227"
+                   HorizontalOptions="Center"/>
+            <Entry x:Name="UserNameEntry" Placeholder="Никнейм" MaxLength="20"
+                   BackgroundColor="#171A20"
+                   TextColor="#EDE6D6"
+                   PlaceholderColor="#9A917E"/>
+            <Button x:Name="ConnectButton" Text="Подключиться"
+                    Clicked="ConnectButton_Clicked"/>
+        </VerticalStackLayout>
+
+        <!-- Игра. Прокручивается: на низком экране кнопки лидера остаются доступны -->
+        <ScrollView x:Name="GameScroll" Grid.Row="1" IsVisible="False">
+            <Grid x:Name="GameGrid" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto">
+
+                <Label x:Name="PhaseLabel" FontSize="18" FontAttributes="Bold"
+                   TextColor="#EDE6D6"/>
+                <Label x:Name="RoleLabel" Grid.Row="1" FontSize="13"
+                   TextColor="#EDE6D6"/>
+
+                <CollectionView x:Name="PlayersCollectionView" Grid.Row="2" Margin="0,6"
+                            BackgroundColor="Transparent">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="Auto,Auto,*" Padding="6,3">
+                                <Label Text="{Binding Name}" VerticalOptions="Center"
+                                   TextColor="#EDE6D6"/>
+                                <Label Grid.Column="1" Text="✦ Жетон магии" FontSize="11"
+                                   TextColor="#C9A227" VerticalOptions="Center"
+                                   Margin="8,0,0,0"
+                                   IsVisible="{Binding HasMagicToken}"/>
+                                <Label Grid.Column="2" HorizontalOptions="End"
+                                   VerticalOptions="Center"
+                                   FontSize="12" TextColor="#9A917E"
+                                   Text="{Binding FlagsText}"/>
+                            </Grid>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <CollectionView x:Name="MessagesCollectionView" Grid.Row="3"
+                            HeightRequest="100" Margin="0,4"
+                            BackgroundColor="#1E2128">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Label Text="{Binding .}" FontSize="12" Margin="4,1"
+                               TextColor="#EDE6D6"/>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <Grid x:Name="InputRow" Grid.Row="4" ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <Entry x:Name="MessageEntry" Placeholder="Сообщение"
+                       BackgroundColor="#171A20"
+                       TextColor="#EDE6D6"
+                       PlaceholderColor="#9A917E"
+                       Completed="MessageEntry_Completed"/>
+                    <Button x:Name="SendButton" Grid.Column="1" Text="→"
+                        WidthRequest="44" Clicked="SendButton_Clicked"/>
+                </Grid>
+
+                <VerticalStackLayout x:Name="ActionsStack" Grid.Row="5" Spacing="6"
+                                 Margin="0,6,0,0"/>
+            </Grid>
+        </ScrollView>
+
+        <!-- Карточка роли: выезжает в правый нижний угол на старте партии -->
+        <Border x:Name="RoleCardBorder"
+                Grid.RowSpan="2"
+                HorizontalOptions="End" VerticalOptions="End"
+                Margin="0,0,14,96"
+                Padding="0"
+                Stroke="#C9A227" StrokeThickness="2"
+                IsVisible="False"
+                TranslationX="400">
+            <Image x:Name="RoleCard" WidthRequest="120" HeightRequest="150"
+                   Aspect="AspectFill"/>
+            <Border.GestureRecognizers>
+                <TapGestureRecognizer Tapped="RoleCard_Tapped"/>
+            </Border.GestureRecognizers>
+        </Border>
+    </Grid>
+</ContentPage>
