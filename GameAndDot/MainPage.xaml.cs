@@ -1,9 +1,7 @@
 ﻿using DotAndGame.Shared;
 using DotAndGame.Shared.Game;
 using GameAndDot.Services;
-using Microsoft.Maui.Dispatching;
 using System.Collections.ObjectModel;
-using System.Text.Json;
 
 namespace GameAndDot
 {
@@ -291,7 +289,7 @@ namespace GameAndDot
                     if (_state.Leader == _myId)
                     {
                         AddLabel($"Соберите отряд из {_state.Size} чел. Нажмите по игрокам.");
-                        AddPlayerToggles(exceptMe: false, single: false);
+                        AddPlayerToggles(exceptMe: false, single: false, max: _state.Size);
                         AddButton("Магия: не выбрана", CycleMagic);
                         AddButton("Подтвердить отряд", ConfirmTeam);
                     }
@@ -354,7 +352,7 @@ namespace GameAndDot
                         }
 
                         AddLabel("Выберите двух подозреваемых.");
-                        AddPlayerToggles(exceptMe: true, single: false);
+                        AddPlayerToggles(exceptMe: true, single: false, max: 2);
                         AddButton("Обвинить", ConfirmAccuse);
                         break;
                     }
@@ -447,12 +445,15 @@ namespace GameAndDot
         }
 
         private void AddPlayerToggles(bool exceptMe, bool single,
-                                      HashSet<string>? forbidden = null)
+                                      HashSet<string>? forbidden = null, int? max = null)
         {
             foreach (var p in _players)
             {
                 if (exceptMe && p.Id == _myId) continue;
-                if (forbidden != null && forbidden.Contains(p.Id)) continue;
+                if (forbidden != null && forbidden.Contains(p.Id))
+                {
+                    continue;
+                }
 
                 var btn = new Button { Text = p.Name };
                 _toggleButtons[p.Id] = btn;
@@ -466,6 +467,10 @@ namespace GameAndDot
                     }
                     else if (!_selected.Remove(p.Id))
                     {
+                        if (max.HasValue && _selected.Count >= max.Value)
+                        {
+                            return;
+                        }
                         _selected.Add(p.Id);
                     }
                     UpdateToggleMarks();

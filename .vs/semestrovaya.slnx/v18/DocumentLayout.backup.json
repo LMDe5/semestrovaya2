@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|c:\\users\\user\\documents\\github\\semestrovaya2\\gameanddot\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F69ACFF-1BE5-3439-7134-AF7F3EBCFD18}|GameAndDot\\GameAndDot.csproj|solutionrelative:gameanddot\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|c:\\users\\user\\documents\\github\\semestrovaya2\\gameanddot.server\\game\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|solutionrelative:gameanddot.server\\game\\gameroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameRoom.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\GameAndDot.Server\\Game\\GameRoom.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server\\Game\\GameRoom.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\GameAndDot.Server\\Game\\GameRoom.cs",
+              "RelativeToolTip": "GameAndDot.Server\\Game\\GameRoom.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAK8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:55:21.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\GameAndDot\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\semestrovaya2\\GameAndDot\\MainPage.xaml.cs",
+              "RelativeToolTip": "GameAndDot\\MainPage.xaml.cs",
+              "ViewState": "AgIAAMQBAAAAAAAAAAAAANUBAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:46:05.505Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
