@@ -7,7 +7,6 @@ namespace GameAndDot.Services
     /// TCP-клиент «Тайного Грааля»: свои бинарные кадры + AES-256-CBC.
     /// Шлёт и читает <see cref="GameMessage"/> в фоновом потоке.
     /// </summary>
-
     public sealed class GraalClient : IDisposable
     {
         private TcpClient? _client;
@@ -22,7 +21,7 @@ namespace GameAndDot.Services
         public event Action? ConnectionLost;
 
         /// <summary>Подключиться и отправить никнейм (первое сообщение).</summary>
-        public async Task ConnectAsync(string host, int port, string name)
+        public async Task ConnectAsync(string host, int port, string name, string email)
         {
             if (_client != null)
                 throw new InvalidOperationException("Клиент уже подключён.");
@@ -35,8 +34,8 @@ namespace GameAndDot.Services
                 _stream = client.GetStream();
                 _client = client;
 
-                // Первое сообщение — никнейм.
-                await SendAsync(new GameMessage { Type = "join", Name = name });
+                // Первое сообщение — никнейм и почта (регистрация в комнате).
+                await SendAsync(new GameMessage { Type = "join", Name = name, Email = email });
 
                 _ = ReceiveLoopAsync();
             }

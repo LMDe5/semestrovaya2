@@ -38,7 +38,12 @@ namespace GameAndDot.Server
                 var join = await GraalProtocol.ReadAsync(stream);
                 if (join == null || string.IsNullOrWhiteSpace(join.Name)) return;
 
-                player = new Player { Id = Id, Name = join.Name.Trim() };
+                player = new Player
+                {
+                    Id = Id,
+                    Name = join.Name.Trim(),
+                    Email = join.Email?.Trim() ?? "",
+                };
 
                 var error = await server.AddPlayerAsync(player, this);
                 if (error != null)
@@ -52,7 +57,7 @@ namespace GameAndDot.Server
                     var incoming = await GraalProtocol.ReadAsync(stream);
                     if (incoming == null) break;
 
-                    // передача пришедшей инфы
+                    // фильтровать типы не нужно: GameRoom сам игнорирует чужие
                     await server.HandleGameMessageAsync(player, incoming);
                 }
             }

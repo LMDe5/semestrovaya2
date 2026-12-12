@@ -5,7 +5,6 @@ using System.Net;
 using System.Net.Sockets;
 using System.Text.Json;
 
-
 namespace GameAndDot.Server
 {
     public class ServerObject
@@ -67,6 +66,9 @@ namespace GameAndDot.Server
                 {
                     if (players.Count >= GameRules.PlayerCount)
                         error = "В игре уже 4 игрока.";
+                    else if (!string.IsNullOrEmpty(player.Email)
+                        && players.Any(p => p.Email.Equals(player.Email, StringComparison.OrdinalIgnoreCase)))
+                        error = "Игрок с такой почтой уже подключён.";
                     else if (players.Any(p => p.Name.Equals(player.Name, StringComparison.OrdinalIgnoreCase)))
                         error = "Игрок с таким именем уже подключён.";
                     else

@@ -7,6 +7,7 @@
         // служебное
         public string? Reason { get; set; }
         public string? Name { get; set; }
+        public string? Email { get; set; }
         public string? PlayerId { get; set; }
         public List<Player>? Players { get; set; }
 

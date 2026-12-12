@@ -1,6 +1,7 @@
 ﻿using DotAndGame.Shared;
 using DotAndGame.Shared.Game;
 using GameAndDot.Services;
+using Microsoft.Maui.Dispatching;
 using System.Collections.ObjectModel;
 using System.Text.Json;
 
@@ -24,8 +25,6 @@ namespace GameAndDot
         private readonly Dictionary<CardChoice, Image> _questCards = new();
         private HorizontalStackLayout? _cardRow;
 
-        private Settings settings = ReadJson();
-
         public MainPage()
         {
             InitializeComponent();
@@ -40,11 +39,6 @@ namespace GameAndDot
             GameScroll.SizeChanged += (_, _) => { FitGrid(); FitPlayers(); };
             ActionsStack.SizeChanged += (_, _) => FitPlayers();
         }
-        static Settings ReadJson()
-        {
-            string jsonString = File.ReadAllText("Settings.Json");
-            return JsonSerializer.Deserialize<Settings>(jsonString);
-        }
 
         // ==================== Подключение ====================
 
@@ -54,6 +48,13 @@ namespace GameAndDot
             if (string.IsNullOrEmpty(name))
             {
                 await DisplayAlertAsync("Ошибка", "Введите никнейм", "ОК");
+                return;
+            }
+
+            var email = EmailEntry.Text?.Trim();
+            if (string.IsNullOrEmpty(email))
+            {
+                await DisplayAlertAsync("Ошибка", "Введите e-mail", "ОК");
                 return;
             }
 
@@ -67,8 +68,7 @@ namespace GameAndDot
             try
             {
                 // TODO: при игре по LAN поменяйте адрес на IP сервера.
-                await _client.ConnectAsync(settings.IpAddress,
-                    int.Parse(settings.Port), name);
+                await _client.ConnectAsync("127.0.0.1", 8888, name, email);
 
                 LoginLayout.IsVisible = false;
                 GameScroll.IsVisible = true;
@@ -436,7 +436,7 @@ namespace GameAndDot
             card.GestureRecognizers.Add(tap);
 
             _questCards[choice] = card;
-            if (_cardRow != null)
+            if (_cardRow  != null)
             {
                 _cardRow.Children.Add(card);
             }

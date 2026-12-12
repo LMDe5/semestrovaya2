@@ -46,6 +46,11 @@
                    BackgroundColor="#171A20"
                    TextColor="#EDE6D6"
                    PlaceholderColor="#9A917E"/>
+            <Entry x:Name="EmailEntry" Placeholder="E-mail" MaxLength="60"
+                   Keyboard="Email"
+                   BackgroundColor="#171A20"
+                   TextColor="#EDE6D6"
+                   PlaceholderColor="#9A917E"/>
             <Button x:Name="ConnectButton" Text="Подключиться"
                     Clicked="ConnectButton_Clicked"/>
         </VerticalStackLayout>
